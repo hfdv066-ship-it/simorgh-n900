@@ -4,13 +4,15 @@ Bootable microSD image (4 MB raw, 188 KB compressed).
 
 ## Download
 
-The compressed image is available in this repository as `simorgh-sd.img.xz` (see Files).
+Direct download (188 KB, xz-compressed):
+https://simorgh-n900-dl-faffgc-preview.freebuff.site/simorgh-sd.img.xz
+
 SHA256 (raw .img): `62f97fd5694938661563989982eeda0edd14684fffde3349a740a953f397b287`
 
 ## Flash to microSD
 
 Windows (balenaEtcher):
-1. Download `simorgh-sd.img.xz` from this repo.
+1. Download `simorgh-sd.img.xz` from the link above.
 2. Decompress with 7-Zip to get `simorgh-sd.img`.
 3. Open balenaEtcher, select `simorgh-sd.img`, select your microSD card, click Flash.
 
